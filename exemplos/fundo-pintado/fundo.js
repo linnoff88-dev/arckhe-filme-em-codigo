@@ -10,7 +10,7 @@
     dia: {
       ceu: ['#2560c4', '#4b90e0', '#9bcdf4', '#e3f4fc'], nuvemLuz: '#ffffff', nuvemSombra: '#93b2de', nuvemBase: '#bcd6f2',
       longe: ['#86b2dc', '#79a9c4', '#5d9a8c'], capim: ['#8ed05c', '#5fae48', '#2f7f3c'], flor: ['#ffffff', '#ffe36e', '#ff9db5'],
-      mar: ['#bfe4f6', '#3f9fd0', '#1f6fae'], areia: ['#f6e6c0', '#e2c898'], luz: '#fffbe6', sol: null, ambiente: ['#fff3d6', 0.06], poste: '#39465c',
+      mar: ['#bfe4f6', '#3f9fd0', '#1f6fae'], areia: ['#f6e6c0', '#e2c898'], luz: '#6C67BD', sol: null, ambiente: ['#fff3d6', 0.06], poste: '#39465c',
     },
     entardecer: {
       ceu: ['#2a3a8c', '#8a5cab', '#f58f7c', '#ffd596'], nuvemLuz: '#ffd9b4', nuvemSombra: '#84609f', nuvemBase: '#f29a86',

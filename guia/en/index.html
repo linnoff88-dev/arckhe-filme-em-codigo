@@ -1,42 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Change your character’s clothes and location without AI changing her face — Film in code</title>
 <meta name="description" content="Free kit: Claude writes a coded artist and a short scene sheet. Change the sheet, the artist stays, and the character keeps the same face. Method: one engine per style.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-filme-em-codigo/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-filme-em-codigo/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-filme-em-codigo/
 <meta property="og:title" content="Change your character’s clothes and location without AI changing her face">
 <meta property="og:description" content="One engine per style: approve the character once and reuse her in as many films as you like. Free kit at ARCKHÉ AI.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-filme-em-codigo/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   img{max-width:100%}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -58,7 +59,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:0;cursor:pointer;font-size:1rem}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:0;cursor:pointer;font-size:1rem}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1360px){nav .links a.opt{display:none}}
   @media(max-width:860px){nav .links a.sec{display:none}}
@@ -113,10 +114,10 @@
   .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
   /* prova */
   .prova{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:26px 26px 22px;margin-top:6px}
-  body.light .prova{border-color:#EAB308}
+  body.light .prova{border-color:#6C67BD}
   .tl{list-style:none;margin:0;padding:0;counter-reset:t}
   .tl li{position:relative;padding:0 0 18px 48px;counter-increment:t}
-  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 .95rem/32px Sora,sans-serif;text-align:center}
+  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 .95rem/32px Sora,sans-serif;text-align:center}
   .tl li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
   .tl li:last-child::after{display:none}
   .tl b{font-family:Sora}
@@ -146,7 +147,7 @@
     <a class="sec opt" href="#referencias">Tools</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Switch theme" title="Switch theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/filme-em-codigo" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-filme-em-codigo" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -162,7 +163,7 @@
         <a class="btn ghost" href="#comecar">How to get started</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Film in code: same face, different scene. One engine per style."></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Film in code: same face, different scene. One engine per style."></figure>
   </div>
 </header>
 
@@ -171,7 +172,7 @@
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">In one sentence</span>
   <p>Tired of asking for just a new outfit and getting a different character? In this free kit, Claude writes an <strong>artist</strong> in code (what the kit calls the <strong>engine</strong>) that knows how to draw one style, and a short <strong>sheet</strong> for the scene: who appears, where, what time, and what they do. For a new film, you change the sheet and the artist stays the same, so the face doesn’t change. It’s for anyone who wants to make an animated film without knowing how to program. You can get started on Claude's website, without installing anything, or with Claude Code (or Codex) on a regular computer, without a graphics card.</p>
-  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Film in code: AI changes the face, one artist per style, the sheet says who and where, the same prompt gives the same video, ask AI to analyze, free on ARCKHÉ AI" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Film in code: AI changes the face, one artist per style, the sheet says who and where, the same prompt gives the same video, ask AI to analyze, free on ARCKHÉ AI" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
 
 <section id="explicado"><div class="wrap">
@@ -291,7 +292,7 @@
     <div class="card"><h3>3. Say yes to what makes sense</h3><p>It shows you the plan. You approve it, it prepares the kit, and shows you the first frames.</p></div>
   </div>
   <div class="pedido" style="margin-top:20px;position:relative">
-<pre id="pedidoTxt" style="white-space:pre-wrap">Read the "filme-em-codigo" kit at https://github.com/linnoff88-dev/filme-em-codigo (the technical instructions page, the README, explains everything, including installation).
+<pre id="pedidoTxt" style="white-space:pre-wrap">Read the "filme-em-codigo" kit at https://github.com/linnoff88-dev/arckhe-filme-em-codigo (the technical instructions page, the README, explains everything, including installation).
 I want an animated film with this character: [describe who they are, where they are, what time it is, and what they do].
 Before doing anything, answer me in plain English:
 1. Which of the 4 ways to animate best fits my idea, and why?
@@ -345,9 +346,9 @@ Don’t install or create anything yet. Show me the plan and wait for me to say 
   <h2>Go <span class="amb">further</span></h2>
   <p class="sub">Other free kits from ARCKHÉ AI for making videos with code.</p>
   <div class="grid g3">
-    <div class="card"><h3>🎙️ video-codigo</h3><p>Video made with code, using local voice narration, with images tied to the spoken words.</p><p><a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Open the guide</a></p></div>
-    <div class="card"><h3>⏱️ sincronia-em-codigo</h3><p>Images, counter, and sound moving together on the same clock, with entire series generated from a spreadsheet.</p><p><a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Open the guide</a></p></div>
-    <div class="card"><h3>🎨 estilo-em-skill</h3><p>The style of a video you liked becomes a recipe the AI can reuse.</p><p><a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Open the guide</a></p></div>
+    <div class="card"><h3>🎙️ video-codigo</h3><p>Video made with code, using local voice narration, with images tied to the spoken words.</p><p><a href="https://linnoff88-dev.github.io/arckhe-filme-em-codigo/ target="_blank" rel="noopener">Open the guide</a></p></div>
+    <div class="card"><h3>⏱️ sincronia-em-codigo</h3><p>Images, counter, and sound moving together on the same clock, with entire series generated from a spreadsheet.</p><p><a href="https://linnoff88-dev.github.io/arckhe-filme-em-codigo/ target="_blank" rel="noopener">Open the guide</a></p></div>
+    <div class="card"><h3>🎨 estilo-em-skill</h3><p>The style of a video you liked becomes a recipe the AI can reuse.</p><p><a href="https://linnoff88-dev.github.io/arckhe-filme-em-codigo/ target="_blank" rel="noopener">Open the guide</a></p></div>
   </div>
 </div></section>
 
@@ -372,7 +373,7 @@ Don’t install or create anything yet. Show me the plan and wait for me to say 
   <div class="wrap">
     <div class="pill">Claude Code</div><div class="pill">Codex</div><div class="pill">no graphics card</div><div class="pill">open source: free to use and modify</div>
     <p style="margin-top:18px">Film in code · free on ARCKHÉ AI, right on the internet ·
-      <a href="https://github.com/linnoff88-dev/filme-em-codigo">linnoff88-dev/filme-em-codigo</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-filme-em-codigo">linnoff88-dev/filme-em-codigo</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

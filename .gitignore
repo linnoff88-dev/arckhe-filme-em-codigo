@@ -8,8 +8,8 @@ frames/
 *.mov
 *.webm
 *.wav
-*.png
-!guia/assets/*.png
+# *.png
+!guia/assets/# *.png
 .DS_Store
 *.log
 !capa/capa.png

@@ -1,42 +1,43 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Troque a roupa e o lugar da sua personagem sem a IA mudar o rosto dela — Filme em código</title>
 <meta name="description" content="Kit grátis: o Claude escreve um desenhista em código e uma ficha curta da cena. Troca a ficha, o desenhista fica, e a personagem mantém o mesmo rosto. Método: um motor por estilo.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-filme-em-codigo/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-filme-em-codigo/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-filme-em-codigo/
 <meta property="og:title" content="Troque a roupa e o lugar da sua personagem sem a IA mudar o rosto dela">
 <meta property="og:description" content="Um motor por estilo: você aprova a personagem uma vez e reaproveita em quantos filmes quiser. Kit grátis no ARCKHÉ AI.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-filme-em-codigo/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   img{max-width:100%}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -58,7 +59,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:0;cursor:pointer;font-size:1rem}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:0;cursor:pointer;font-size:1rem}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1360px){nav .links a.opt{display:none}}
   @media(max-width:860px){nav .links a.sec{display:none}}
@@ -113,10 +114,10 @@
   .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
   /* prova */
   .prova{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:26px 26px 22px;margin-top:6px}
-  body.light .prova{border-color:#EAB308}
+  body.light .prova{border-color:#6C67BD}
   .tl{list-style:none;margin:0;padding:0;counter-reset:t}
   .tl li{position:relative;padding:0 0 18px 48px;counter-increment:t}
-  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 .95rem/32px Sora,sans-serif;text-align:center}
+  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 .95rem/32px Sora,sans-serif;text-align:center}
   .tl li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
   .tl li:last-child::after{display:none}
   .tl b{font-family:Sora}
@@ -146,7 +147,7 @@
     <a class="sec opt" href="#referencias">Ferramentas</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/filme-em-codigo" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-filme-em-codigo" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -162,7 +163,7 @@
         <a class="btn ghost" href="#comecar">Como começar</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Filme em código: mesmo rosto, outra cena. Um motor por estilo."></figure>
+    <figure><img src="../capa/capa.png" alt="Filme em código: mesmo rosto, outra cena. Um motor por estilo."></figure>
   </div>
 </header>
 
@@ -170,7 +171,7 @@
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em uma frase</span>
   <p>Cansou de pedir só uma roupa nova e receber outra personagem? Neste kit grátis, o Claude escreve um <strong>desenhista</strong> em código (é o que o kit chama de <strong>motor</strong>), que sabe desenhar um estilo, e uma <strong>ficha</strong> curta da cena: quem aparece, onde, que hora e o que faz. Para um filme novo, você troca a ficha e o desenhista fica, por isso o rosto nêo muda. Serve para quem quer fazer filme animado sem saber programar. Dá para começar no próprio site do Claude, sem instalar nada, ou no Claude Code (ou no Codex), num computador comum, sem placa de vídeo.</p>
-  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Filme em código: a IA troca o rosto, um desenhista por estilo, a ficha com quem e onde, o mesmo pedido dá o mesmo vídeo, peça para a IA analisar, grátis no ARCKHÉ AI" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Filme em código: a IA troca o rosto, um desenhista por estilo, a ficha com quem e onde, o mesmo pedido dá o mesmo vídeo, peça para a IA analisar, grátis no ARCKHÉ AI" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
 
 <section id="explicado"><div class="wrap">
@@ -290,7 +291,7 @@
     <div class="card"><h3>3. Diga sim ao que fizer sentido</h3><p>Ela mostra o plano. Você aprova, ela prepara o kit e mostra os primeiros quadros.</p></div>
   </div>
   <div class="pedido" style="margin-top:20px;position:relative">
-<pre id="pedidoTxt" style="white-space:pre-wrap">Leia o kit "filme-em-codigo" em https://github.com/linnoff88-dev/filme-em-codigo (a página de instruções técnicas, o README, explica tudo, inclusive a instalaçêo).
+<pre id="pedidoTxt" style="white-space:pre-wrap">Leia o kit "filme-em-codigo" em https://github.com/linnoff88-dev/arckhe-filme-em-codigo (a página de instruções técnicas, o README, explica tudo, inclusive a instalaçêo).
 Quero um filme animado com esta personagem: [descreva quem é, onde está, que hora é e o que faz].
 Antes de fazer qualquer coisa, me responda em português simples:
 1. Qual dos 4 jeitos de animar combina com a minha ideia, e por quê?
@@ -299,7 +300,7 @@ Antes de fazer qualquer coisa, me responda em português simples:
 Nêo instale nem crie nada ainda. Mostre o plano e espere eu dizer sim.</pre>
     <button class="btn" id="copiarPedido" style="margin-top:10px">Copiar o pedido</button>
   </div>
-  <div class="card" style="margin-top:16px"><h3>🛠️ É técnico e prefere instalar à mêo?</h3><p>Os passos com os comandos, o que precisa estar instalado e os testes estêo na página de instruções técnicas do kit, no GitHub (o site onde o kit fica guardado).</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/filme-em-codigo#instalaçêo-técnica" target="_blank" rel="noopener">Ver a instalaçêo técnica</a></p></div>
+  <div class="card" style="margin-top:16px"><h3>🛠️ É técnico e prefere instalar à mêo?</h3><p>Os passos com os comandos, o que precisa estar instalado e os testes estêo na página de instruções técnicas do kit, no GitHub (o site onde o kit fica guardado).</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-filme-em-codigo#instalaçêo-técnica" target="_blank" rel="noopener">Ver a instalaçêo técnica</a></p></div>
 </div></section>
 
 <section id="prova"><div class="wrap">
@@ -344,9 +345,9 @@ Nêo instale nem crie nada ainda. Mostre o plano e espere eu dizer sim.</pre>
   <h2>Para ir <span class="amb">além</span></h2>
   <p class="sub">Outros kits grátis do ARCKHÉ AI que fazem vídeo com código.</p>
   <div class="grid g3">
-    <div class="card"><h3>🎙️ video-codigo</h3><p>Vídeo feito em código com narraçêo em voz local, e a imagem presa à palavra falada.</p><p><a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Abrir o guia</a></p></div>
-    <div class="card"><h3>⏱️ sincronia-em-codigo</h3><p>Imagem, contador e som andando juntos no mesmo relógio, e séries inteiras a partir de uma planilha.</p><p><a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Abrir o guia</a></p></div>
-    <div class="card"><h3>🎨 estilo-em-skill</h3><p>O estilo de um vídeo de que você gostou vira uma receita que a IA reaproveita.</p><p><a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Abrir o guia</a></p></div>
+    <div class="card"><h3>🎙️ video-codigo</h3><p>Vídeo feito em código com narraçêo em voz local, e a imagem presa à palavra falada.</p><p><a href="https://linnoff88-dev.github.io/arckhe-filme-em-codigo/ target="_blank" rel="noopener">Abrir o guia</a></p></div>
+    <div class="card"><h3>⏱️ sincronia-em-codigo</h3><p>Imagem, contador e som andando juntos no mesmo relógio, e séries inteiras a partir de uma planilha.</p><p><a href="https://linnoff88-dev.github.io/arckhe-filme-em-codigo/ target="_blank" rel="noopener">Abrir o guia</a></p></div>
+    <div class="card"><h3>🎨 estilo-em-skill</h3><p>O estilo de um vídeo de que você gostou vira uma receita que a IA reaproveita.</p><p><a href="https://linnoff88-dev.github.io/arckhe-filme-em-codigo/ target="_blank" rel="noopener">Abrir o guia</a></p></div>
   </div>
 </div></section>
 
@@ -371,7 +372,7 @@ Nêo instale nem crie nada ainda. Mostre o plano e espere eu dizer sim.</pre>
   <div class="wrap">
     <div class="pill">Claude Code</div><div class="pill">Codex</div><div class="pill">sem placa de vídeo</div><div class="pill">código aberto: pode usar e modificar</div>
     <p style="margin-top:18px">Filme em código · grátis no ARCKHÉ AI, direto na internet ·
-      <a href="https://github.com/linnoff88-dev/filme-em-codigo">linnoff88-dev/filme-em-codigo</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-filme-em-codigo">linnoff88-dev/filme-em-codigo</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
