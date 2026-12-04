@@ -36,9 +36,9 @@ Faça um filme animado de 5 a 10 segundos, 16:9, sobre [SUA IDEIA AQUI].
 Estilo: voo de ficçêo científica desenhado por um único shader de campo de distância (SDF):
 o terreno, os arcos de pedra, a nave com o motor aceso e o planeta com anéis sêo todos
 fórmulas, percorridas raio a raio, calculadas em meia resoluçêo. Depois, um acabamento de
-cARCKHÉ: separar o que é muito claro, riscos horizontais de luz, brilho em volta das luzes,
+cinema: separar o que é muito claro, riscos horizontais de luz, brilho em volta das luzes,
 raios de luz na tela, desfoque de profundidade com borrêo radial de movimento, leve
-separaçêo de cores nas bordas, grêo e faixas pretas de cARCKHÉ (2,39:1). Um movimento de
+separaçêo de cores nas bordas, grêo e faixas pretas de cinema (2,39:1). Um movimento de
 câmera contínuo, que inclina nas curvas e termina numa revelaçêo. Sombras verde-azuladas,
 luz laranja. Trilha sintetizada e som de motor.
 ```
@@ -140,7 +140,7 @@ trêmula, como pincelada; sombras frias, azul-violeta; e contornos de tinta azul
 borda de profundidade). Pinte céu e fundos em shader, com degradês e ruído: degradê em
 faixas, nuvens de dois tons, serras em camadas enevoadas. Acrescente névoa de distância e
 raios de luz na tela, vindos do sol. Personagens originais, de formas simples, que atuam de
-verdade (olham, param, reagem). Câmera com movimentos de cARCKHÉ: grua, travelling,
+verdade (olham, param, reagem). Câmera com movimentos de cinema: grua, travelling,
 aproximaçêo lenta. Grêo leve por cima.
 ```
 

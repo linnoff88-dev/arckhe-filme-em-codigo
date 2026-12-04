@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Film in code: new scene, same face](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filme-em-codigo/
+[![Film in code: new scene, same face](https://linnoff88-dev.github.io/arckhe-filme-em-codigo/guia/)](https://linnoff88-dev.github.io/arckhe-filme-em-codigo/
 
 **Change your character’s clothes and setting without the AI changing their face.** The method is called
 **one engine per style**: approve the character once, then reuse them in as many films as you like.

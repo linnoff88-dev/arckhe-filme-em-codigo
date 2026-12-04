@@ -65,9 +65,9 @@ Este kit usa diretamente só três: **three.js** (dentro de `vendor/`), **FFmpeg
 
 | Repositório | Para que serve | Licença | Último envio | Guia |
 |---|---|---|---|---|
-| [linnoff88-dev/video-codigo](https://github.com/linnoff88-dev/video-codigo) | vídeo em HTML/Canvas com voz local presa à palavra | sem licença declarada no GitHub | 07/11/2026 | https://linnoff88-dev.github.io/arckhe-filme-em-codigo/ |
-| [linnoff88-dev/sincronia-em-codigo](https://github.com/linnoff88-dev/sincronia-em-codigo) | relógio único para imagem, contador e som; série por planilha | MIT | 14/11/2026 | https://linnoff88-dev.github.io/arckhe-filme-em-codigo/ |
-| [linnoff88-dev/estilo-em-skill](https://github.com/linnoff88-dev/estilo-em-skill) | o estilo de um vídeo vira uma skill reutilizável | MIT | 13/11/2026 | https://linnoff88-dev.github.io/arckhe-filme-em-codigo/ |
+| [linnoff88-dev/video-codigo](https://github.com/linnoff88-dev/arckhe-video-codigo) | vídeo em HTML/Canvas com voz local presa à palavra | sem licença declarada no GitHub | 07/11/2026 | https://linnoff88-dev.github.io/arckhe-filme-em-codigo/ |
+| [linnoff88-dev/sincronia-em-codigo](https://github.com/linnoff88-dev/arckhe-sincronia-em-codigo) | relógio único para imagem, contador e som; série por planilha | MIT | 14/11/2026 | https://linnoff88-dev.github.io/arckhe-filme-em-codigo/ |
+| [linnoff88-dev/estilo-em-skill](https://github.com/linnoff88-dev/arckhe-estilo-em-skill) | o estilo de um vídeo vira uma skill reutilizável | MIT | 13/11/2026 | https://linnoff88-dev.github.io/arckhe-filme-em-codigo/ |
 
 ## Como conferir de novo
 

@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Película en código: otra escena, mismo rostro](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filme-em-codigo/
+[![Película en código: otra escena, mismo rostro](https://linnoff88-dev.github.io/arckhe-filme-em-codigo/guia/)](https://linnoff88-dev.github.io/arckhe-filme-em-codigo/
 
 **Cambia la ropa y el lugar de tu personaje sin que la IA le cambie el rostro.** El método se llama
 **un motor por estilo**: apruebas al personaje una vez y lo reutilizas en tantas películas como quieras.
